@@ -1,0 +1,8 @@
+@page { size: A4; margin: 20mm; }
+body { margin: 0; color: #1f1f1f; font: 14pt/1.4 Carlito, Calibri, sans-serif; text-align: center; }
+section { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 256mm; }
+section + section { break-before: page; }
+h1 { margin: 0 0 4mm; font: 700 34pt/1.2 Caladea, Cambria, serif; }
+p { margin: 0; }
+svg { width: 125mm; height: 125mm; margin: 10mm 0; }
+.address { font-size: 11pt; overflow-wrap: anywhere; }

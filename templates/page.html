@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>$pagetitle$</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/sheet.js" defer></script>
+</head>
+<body class="$theme$">
+<header class="site-bar">
+<span>The Naughty List Job</span>
+<span class="downloads">Download <a href="$name$.pdf">PDF</a> <a href="$name$.md" download>Markdown</a></span>
+</header>
+$if(toc)$
+<nav class="contents" id="contents" aria-label="Contents">
+<h2>Contents</h2>
+$table-of-contents$
+</nav>
+$endif$
+<main>
+$body$
+</main>
+$if(toc)$
+<a class="to-contents" href="#contents">Contents</a>
+$endif$
+</body>
+</html>
