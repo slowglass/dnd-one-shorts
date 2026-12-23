@@ -36,7 +36,10 @@ page() {
 
   {
     echo "<section><h1>$title</h1><p>$who</p>"
-    qrencode -t SVG --inline -l M -m 4 "$site/$address/"
+    # Level H still scans with up to 30% of the code hidden, which leaves room for the label.
+    echo '<div class="code">'
+    qrencode -t SVG --inline -l H -m 4 "$site/$address/"
+    echo '<span>D&amp;D</span></div>'
     echo "<p class=\"address\">$site/$address/</p></section>"
   } >> "$qr"
 }
