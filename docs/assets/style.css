@@ -1,0 +1,147 @@
+@font-face { font-family: Carlito; src: url(fonts/carlito-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Carlito; font-style: italic; src: url(fonts/carlito-latin-400-italic.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Carlito; font-weight: 700; src: url(fonts/carlito-latin-700-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Caladea; font-weight: 700; src: url(fonts/caladea-latin-700-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Caladea; font-style: italic; src: url(fonts/caladea-latin-400-italic.woff2) format("woff2"); font-display: swap; }
+
+:root {
+  --deep: #26211f;
+  --main: #a3151f;
+  --tint: #f8eeea;
+  --paper: #fffefa;
+  --text: #1f1f1f;
+  --rule: #d5d0c8;
+  color-scheme: light;
+}
+.snow-queen { --deep: #102a4a; --main: #17517e; --tint: #e8f2fb; }
+.evil-queen { --deep: #0e2c22; --main: #1c5c3f; --tint: #e9f4ec; }
+.queen-of-hearts { --deep: #5a0610; --main: #a3101d; --tint: #fdeeec; }
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--text); font: 1.0625rem/1.5 Carlito, Calibri, sans-serif; }
+main { max-width: 56rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+a { color: var(--main); }
+:focus-visible { outline: 3px solid var(--main); outline-offset: 2px; }
+img { max-width: 100%; }
+
+h1, h2, h3 { font-family: Caladea, Cambria, serif; line-height: 1.2; color: var(--deep); text-wrap: balance; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 1rem; }
+h2 { margin: 2.25rem 0 1rem; padding: .3rem .75rem; border-radius: 4px; background: var(--main); color: #fff; font-size: 1.3rem; }
+h3 { margin: 1.5rem 0 .35rem; font-size: 1.15rem; }
+p, ul, ol { margin: 0 0 .8rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin-bottom: .3rem; }
+
+.site-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1.5rem; padding: .6rem 1.25rem; background: var(--deep); color: #fff; }
+.site-bar a { color: #fff; }
+.downloads a { margin-left: .6rem; }
+
+table { width: 100%; margin: 0 0 1.2rem; border-collapse: collapse; }
+th, td { padding: .4rem .6rem .4rem 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+thead th { color: var(--main); font-size: .9rem; vertical-align: bottom; }
+
+/* Character sheets */
+.hero { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 1.75rem; align-items: start; }
+.hero > p { margin: 0; }
+.hero img { display: block; width: 100%; height: auto; border: 3px solid var(--main); border-radius: 10px; }
+.intro > p:first-child { color: var(--main); font-size: 1.15rem; margin-bottom: 0; }
+.intro em { font: italic 1.1rem/1.45 Caladea, Cambria, serif; }
+
+.vitals table, .abilities table { table-layout: fixed; margin-bottom: .75rem; }
+.vitals table { background: var(--deep); color: #fff; border-radius: 8px; overflow: hidden; }
+.vitals thead, .vitals tbody { display: table-header-group; }
+.vitals thead { display: table-footer-group; }
+.vitals th, .vitals td { border: 0; padding: .2rem; text-align: center; vertical-align: top; }
+.vitals th { color: #fff; font-weight: 400; font-size: .8rem; line-height: 1.2; padding-bottom: .5rem; }
+.vitals td { font: 700 1.5rem/1.2 Caladea, Cambria, serif; padding-top: .5rem; white-space: nowrap; }
+.abilities table { background: var(--tint); border-radius: 8px; }
+.abilities col:first-child { width: 4.5rem; }
+.abilities th, .abilities td { padding: .2rem; border: 0; text-align: center; }
+.abilities thead th { padding-top: .5rem; }
+.abilities td:first-child { padding-left: .6rem; text-align: left; font-size: .85rem; vertical-align: middle; }
+.abilities td:first-child strong { font-weight: 400; }
+.abilities tbody tr:first-child td:not(:first-child) { font: 700 1.35rem/1.2 Caladea, Cambria, serif; color: var(--deep); }
+.abilities tbody tr:last-child td { padding-bottom: .5rem; }
+.abilities td strong { color: var(--main); }
+.abilities td:first-child strong { color: inherit; }
+
+.attacks table { table-layout: auto; }
+.attacks col { width: auto !important; }
+.attacks th, .ticks { white-space: nowrap; }
+.attacks td:nth-child(-n+3) { white-space: nowrap; padding-right: 1.25rem; }
+
+.columns { columns: 2; column-gap: 2rem; }
+.columns h3 { margin-top: 0; font-family: inherit; break-after: avoid; }
+.columns p, .columns li { break-inside: avoid; }
+.columns ul, .columns ol { margin-bottom: 1.1rem; }
+.spells h3 { padding-bottom: .15rem; border-bottom: 2px solid var(--main); }
+.spells ul { padding: 0; list-style: none; }
+
+details { padding: .75rem 1rem; border: 2px dashed var(--main); border-radius: 8px; background: var(--tint); }
+summary { font-weight: 700; cursor: pointer; }
+details p { margin: .5rem 0 0; }
+
+.tick { width: 1.5rem; height: 1.5rem; margin: 0 .3rem .1rem 0; padding: 0; border: 2px solid var(--main); border-radius: 5px; background: var(--paper); vertical-align: middle; cursor: pointer; }
+.tick[aria-pressed=true] { background: var(--main); }
+.tracker { display: flex; align-items: center; gap: .75rem; margin-bottom: .8rem; padding: .5rem .75rem; border: 2px solid var(--main); border-radius: 8px; }
+.tracker input { width: 5rem; padding: .2rem .5rem; border: 1px solid var(--rule); border-radius: 5px; background: #fff; color: inherit; font: 700 1.25rem Caladea, Cambria, serif; }
+.notes { display: block; margin-top: 1.25rem; }
+.notes textarea { display: block; width: 100%; min-height: 8rem; margin-top: .3rem; padding: .6rem; border: 2px solid var(--main); border-radius: 8px; background: #fff; color: inherit; font: inherit; }
+.reset { margin-top: 1rem; padding: .5rem 1rem; border: 2px solid var(--main); border-radius: 8px; background: none; color: var(--main); font: inherit; font-weight: 700; cursor: pointer; }
+
+/* The adventure */
+.adventure blockquote { margin: 0 0 1.2rem; padding: .9rem 1.2rem; border-radius: 8px; background: var(--tint); font: italic 1.1rem/1.5 Caladea, Cambria, serif; }
+.adventure blockquote p { margin: 0; }
+.adventure h3 { font-size: 1.35rem; }
+.adventure h3[id$=snow-queen] { color: #17517e; }
+.adventure h3[id$=evil-queen] { color: #1c5c3f; }
+.adventure h3[id$=queen-of-hearts] { color: #a3101d; }
+.adventure .task-list { padding: 0; list-style: none; }
+.adventure input[type=checkbox] { width: 1.15rem; height: 1.15rem; margin: 0 .5rem 0 0; vertical-align: -.15rem; accent-color: var(--main); }
+.contents { max-width: 56rem; margin: 0 auto; padding: 1.25rem 1.25rem 0; }
+.contents h2 { margin: 0 0 .5rem; padding: 0; background: none; color: var(--deep); }
+.contents ul { margin: 0; padding: 0; list-style: none; }
+.contents ul ul { columns: 2; }
+.to-contents { position: fixed; right: 1rem; bottom: 1rem; padding: .5rem 1rem; border-radius: 99px; background: var(--deep); color: #fff; }
+
+@media (min-width: 72rem) {
+  .adventure { display: grid; grid-template-columns: 16rem minmax(0, 56rem); justify-content: center; column-gap: 2rem; }
+  .adventure .site-bar { grid-column: 1 / -1; }
+  .contents { position: sticky; top: 0; align-self: start; width: 100%; max-height: 100vh; overflow: auto; padding: 2rem 0 1rem 1.25rem; }
+  .contents ul ul { columns: 1; }
+  .to-contents { display: none; }
+}
+
+@media screen and (max-width: 44rem) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero > p, .hero > img { max-width: 20rem; }
+  .columns { columns: 1; }
+  .attacks thead { display: none; }
+  .attacks table, .attacks tbody { display: block; }
+  .attacks tr { display: grid; grid-template-columns: 1fr auto auto; padding: .5rem 0; border-bottom: 1px solid var(--rule); }
+  .attacks td { padding: 0; border: 0; }
+  .attacks td:nth-child(3) { padding-right: 0; }
+  .attacks td:nth-child(4) { grid-column: 1 / -1; }
+  .abilities col:first-child { width: 3.75rem; }
+  .adventure main > table { display: block; overflow-x: auto; }
+  .adventure main > table col { width: auto !important; }
+  .adventure main > table tr:has(> :nth-child(4)) > * { min-width: 8rem; }
+  .adventure main > table tr:has(> :nth-child(7)) > * { min-width: 0; padding-right: .3rem; }
+}
+
+@page { size: A4; margin: 15mm 15mm 17mm; @bottom-center { content: counter(page); font: 9pt Carlito, Calibri, sans-serif; } }
+@media print {
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body { font-size: 10.5pt; line-height: 1.42; background: none; }
+  main { max-width: none; padding: 0; }
+  .site-bar, .contents, .to-contents, .reset { display: none; }
+  h1 { font-size: 26pt; }
+  h2 { font-size: 14pt; margin-top: 1.4rem; }
+  h2, h3, h3 + p:has(> em:only-child) { break-after: avoid; }
+  table, blockquote, li, details { break-inside: avoid; }
+  p { orphans: 3; widows: 3; }
+  .hero { grid-template-columns: 6cm minmax(0, 1fr); }
+  .vitals td { font-size: 15pt; }
+  .vitals th { font-size: 8pt; }
+}
