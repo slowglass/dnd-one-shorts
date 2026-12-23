@@ -17,6 +17,15 @@ A Christmas heist for a DM and three 5th-level players, using the 2024 rules.
 
 The [TV background](docs/ace21e92ebeba0afddc66e9d/index.html) is a page with only a picture on it, for the players to see between scenes. Click it to fill the screen.
 
+The [TV slideshow](docs/4c045c5f19c29bea17778560/index.html) starts on the same picture, then steps through the adventure's pictures in the order they come up:
+
+| To do this | Use |
+| --- | --- |
+| Next picture | Click, right arrow or space |
+| Back one | Right-click or left arrow |
+| Back to the first picture | Home |
+| Full screen | F |
+
 ## The website
 
 GitHub Pages serves the `docs/` folder. Each page has a random address, listed in [addresses.txt](the-naughty-list-job/addresses.txt), and no page links to another. **Keep this repo private.** The site itself is public, so the random addresses are all that stops players finding the spoilers.

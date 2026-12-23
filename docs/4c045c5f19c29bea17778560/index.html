@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Christmas Eve</title>
+<style>
+html, body { height: 100%; margin: 0; background: #000; overflow: hidden; cursor: none; touch-action: manipulation; user-select: none; }
+img { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .6s; }
+img.showing { opacity: 1; }
+</style>
+</head>
+<body>
+<script>
+// Click: next picture. Right-click or left arrow: back. F: full screen. Home: first picture.
+const count = 10;
+const pictures = Array.from({ length: count }, (_, i) => {
+  const picture = document.createElement("img");
+  picture.src = `${i + 1}.jpg`;
+  picture.alt = "";
+  picture.draggable = false;
+  document.body.append(picture);
+  return picture;
+});
+let current = 0;
+pictures[0].classList.add("showing");
+
+// Stops at the first and last pictures, so an extra click never wraps round.
+function show(index) {
+  pictures[current].classList.remove("showing");
+  current = Math.min(Math.max(index, 0), count - 1);
+  pictures[current].classList.add("showing");
+}
+
+// A double click counts once, so it can't skip ahead to a later scene.
+let lastClick = -Infinity;
+document.addEventListener("click", (event) => {
+  if (event.timeStamp - lastClick > 700) show(current + 1);
+  lastClick = event.timeStamp;
+});
+document.addEventListener("contextmenu", (event) => {
+  event.preventDefault();
+  show(current - 1);
+});
+document.addEventListener("keydown", (event) => {
+  if (event.repeat || event.ctrlKey || event.altKey || event.metaKey) return;
+  if (["ArrowRight", "PageDown", " "].includes(event.key)) show(current + 1);
+  else if (["ArrowLeft", "PageUp", "Backspace"].includes(event.key)) show(current - 1);
+  else if (event.key === "Home") show(0);
+  else if (event.key.toLowerCase() === "f") {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else document.documentElement.requestFullscreen?.().catch(() => {});
+  } else return;
+  event.preventDefault();
+});
+
+// Stop the screen going to sleep, where the browser allows it.
+const stayAwake = () => {
+  if (document.visibilityState === "visible") navigator.wakeLock?.request("screen").catch(() => {});
+};
+document.addEventListener("visibilitychange", stayAwake);
+stayAwake();
+</script>
+</body>
+</html>

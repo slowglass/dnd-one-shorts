@@ -64,3 +64,14 @@ backdrop=docs/$(address_of backdrop)
 mkdir -p "$backdrop"
 cp templates/backdrop.html "$backdrop/index.html"
 cp "$game/images/backdrop.jpg" "$backdrop/"
+
+# The slideshow for the TV: one picture at a time, in the order they come up in
+# play. The files are numbered so that nothing on the page names what's coming.
+slideshow=docs/$(address_of slideshow)
+mkdir -p "$slideshow"
+count=0
+for picture in backdrop tavern north-pole workshop shelf-elf mrs-claus sleigh vault fairy-godmother midnight; do
+  count=$((count + 1))
+  cp "$game/images/$picture.jpg" "$slideshow/$count.jpg"
+done
+sed "s/COUNT/$count/" templates/slideshow.html > "$slideshow/index.html"
