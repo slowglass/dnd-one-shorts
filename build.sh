@@ -21,16 +21,15 @@ page() {
   address=$(awk -v name="$name" '$1 == name { print $2 }' "$game/addresses.txt")
   [ -n "$address" ] || { echo "No address for $name" >&2; exit 1; }
   out=docs/$address
-  rm -rf "$out"
-  mkdir -p "$out"
+  mkdir -p "$out/images"
+  grep -o 'images/[a-z-]*\.jpg' "$game/$name.md" | while read -r image; do
+    cp "$game/$image" "$out/images/"
+  done
 
   pandoc "$game/$name.md" -f gfm -t html5 --template templates/page.html \
     -M theme="$name" -M name="$name" -M pagetitle="$title" "$@" -o "$out/index.html"
   if [ "$name" = adventure ]; then
     pdf "$PWD/$out/index.html" "$game/$name.pdf"
-  else
-    mkdir "$out/images"
-    cp "$game/images/$name.jpg" "$out/images/"
   fi
   cp "$game/$name.md" "$game/$name.pdf" "$out/"
 

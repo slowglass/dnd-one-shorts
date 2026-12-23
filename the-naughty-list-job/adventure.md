@@ -40,6 +40,8 @@ Spend a token to do one of these:
 
 ## The briefing
 
+![A hooded woman with a scarf across her face waits at a tavern table with a map, drinks, lumps of coal and a mouse](images/tavern.jpg)
+
 > Christmas Eve, eight o’clock. The back room of the Poisoned Apple, the only tavern that still serves you. On the table are three drinks, one map, and three lumps of coal. Each lump has a name on it.
 
 The host is **Mistress Ash**, a brisk, soot-stained fixer with a scarf across half her face. She explains the hundred-year clause, then lays out the job:
@@ -71,6 +73,8 @@ Then they choose a way in.
 
 ## Act 1: Getting in
 
+![A gingerbread fortress on the ice under the northern lights, with a searchlight on its tallest tower](images/north-pole.jpg)
+
 > The North Pole glitters across the ice: gingerbread walls forty feet high, icing on the battlements, a searchlight shaped like a star. Somewhere inside, a great many people are singing. They are all on exactly the same note.
 
 Run only the route they choose. Each has three obstacles. Let a different player lead on each one, at DC 13. Failure brings a cost or a complication, never a dead end.
@@ -87,9 +91,13 @@ Run only the route they choose. Each has three obstacles. Let a different player
 
 ## Act 2: The workshop
 
+![Rows of smiling elves at their benches in a workshop the size of a cathedral, with shelves of dolls in red suits along the walls](images/workshop.jpg)
+
 > A hall the size of a cathedral, and not one hammer falling. Hundreds of elves stand at their benches, perfectly still, beaming. On the shelves above them sit rows of small dolls in red felt suits. You are fairly sure that one of them was facing the other way.
 
 **The Shelf Elves.** These are the Godmother’s informers. For years they have sat in people’s houses and reported everything. They can’t move while they’re being watched. Let the villainesses search the hall, and each time everyone looks away, bring the dolls one shelf lower. Then six of them attack, dropping from different shelves so that no more than two are ever caught in one Blizzard.
+
+<img src="images/mrs-claus.jpg" alt="Mrs Claus with a rolling pin and a mug of cocoa" width="260" align="right">
 
 **Mrs Claus.** After the fight, a pantry door opens a crack and a rolling pin beckons them in. Mrs Claus has been hiding since teatime, and explains:
 
@@ -101,9 +109,13 @@ Her cocoa **counts as a long rest and clears all exhaustion**. She offers a barg
 
 **Secret 2: the smile.** A half-frozen elf in the pantry can still whisper. “She does it to herself as well. Every morning, in the mirror. She hasn’t been happy in years.”
 
+![Santa’s red and gold sleigh, piled high with presents and unguarded](images/sleigh.jpg)
+
 **The sleigh.** On the way to the vault they pass Santa’s sleigh, loaded with every present in the world and entirely unguarded. Say nothing. Let them look at it.
 
 ## Act 3: The vault
+
+![The vault: a huge open book on a lectern, a red quill beside it, and Santa in a snow globe](images/vault.jpg)
 
 *The big character moments are here, so give each player the floor.*
 
@@ -128,6 +140,8 @@ Whoever is written in takes on the doom as well. The villainesses can have their
 As somebody picks up the pen, the first chime of midnight sounds.
 
 ## Midnight
+
+![The three queens face the Fairy Godmother, who hovers above the List in front of a glowing clock](images/midnight.jpg)
 
 > “Oh, my poor darlings,” says a voice like warm syrup. “All that anger. All that *black*. Don’t worry. I’m going to fix you.”
 
@@ -347,6 +361,8 @@ There are two fights. The Shelf Elves should feel creepy more than deadly, and t
 
 ### Shelf Elf (six in Act 2)
 
+<img src="images/shelf-elf.jpg" alt="A Shelf Elf: a felt doll in a red suit, writing in a small notebook" width="260" align="right">
+
 *A felt doll with painted eyes and a small, sharp notebook.*
 
 - **AC** 15 · **Hit points** 30 · **Speed** 30 ft · **Saves** +2
@@ -355,6 +371,8 @@ There are two fights. The Shelf Elves should feel creepy more than deadly, and t
 - **I’m telling:** when an elf hits, it announces something embarrassing that the target did when she thought she was alone. The player decides what.
 
 ### The Fairy Godmother
+
+<img src="images/fairy-godmother.jpg" alt="The Fairy Godmother: lilac silk, silver hair, wings, a wand and a horned shadow behind her" width="260" align="right">
 
 *Lilac silk, a warm smile and a wand like a knitting needle. She never raises her voice.*
 
