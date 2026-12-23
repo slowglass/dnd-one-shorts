@@ -70,7 +70,7 @@ cp "$game/images/backdrop.jpg" "$backdrop/"
 slideshow=docs/$(address_of slideshow)
 mkdir -p "$slideshow"
 count=0
-for picture in backdrop tavern north-pole workshop shelf-elf mrs-claus sleigh vault fairy-godmother midnight; do
+for picture in backdrop queens tavern north-pole workshop shelf-elf mrs-claus sleigh vault fairy-godmother midnight; do
   count=$((count + 1))
   cp "$game/images/$picture.jpg" "$slideshow/$count.jpg"
 done

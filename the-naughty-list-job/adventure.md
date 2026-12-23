@@ -40,6 +40,8 @@ Spend a token to do one of these:
 
 ## The briefing
 
+![The three queens arguing round a tavern table](images/queens.jpg)
+
 ![A hooded woman with a scarf across her face waits at a tavern table with a map, drinks, lumps of coal and a mouse](images/tavern.jpg)
 
 > Christmas Eve, eight o’clock. The back room of the Poisoned Apple, the only tavern that still serves you. On the table are three drinks, one map, and three lumps of coal. Each lump has a name on it.

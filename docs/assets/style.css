@@ -148,6 +148,7 @@ details p { margin: .5rem 0 0; }
   h1 { font-size: 26pt; }
   h2 { font-size: 14pt; margin-top: 1.4rem; }
   h2, h3, h3 + p:has(> em:only-child) { break-after: avoid; }
+  #enemies, #dm-cheat-sheet { break-before: page; }
   table, blockquote, li, details { break-inside: avoid; }
   p { orphans: 3; widows: 3; }
   .picture { width: 135mm; margin: 0 auto 4mm; }
