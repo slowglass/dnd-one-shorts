@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Christmas Eve</title>
+<style>
+html, body { height: 100%; margin: 0; background: #0b1220; overflow: hidden; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; cursor: none; }
+</style>
+</head>
+<body>
+<img src="backdrop.jpg" alt="A snowy forest at night, with a small house glowing in the distance">
+<script>
+// Click or tap to fill the screen, and again to leave.
+document.addEventListener("click", () => {
+  if (document.fullscreenElement) document.exitFullscreen();
+  else document.documentElement.requestFullscreen?.().catch(() => {});
+});
+
+// Stop the screen going to sleep, where the browser allows it.
+const stayAwake = () => {
+  if (document.visibilityState === "visible") navigator.wakeLock?.request("screen").catch(() => {});
+};
+document.addEventListener("visibilitychange", stayAwake);
+stayAwake();
+</script>
+</body>
+</html>

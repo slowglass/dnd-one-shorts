@@ -14,12 +14,16 @@ pdf() {
     --print-to-pdf="$2" "file://$1"
 }
 
+address_of() {
+  awk -v name="$1" '$1 == name { print $2; found = 1 } END { exit !found }' "$game/addresses.txt" ||
+    { echo "No address for $1" >&2; exit 1; }
+}
+
 # page <name> <title> <who the QR code is for> [pandoc options]
 page() {
   name=$1 title=$2 who=$3
   shift 3
-  address=$(awk -v name="$name" '$1 == name { print $2 }' "$game/addresses.txt")
-  [ -n "$address" ] || { echo "No address for $name" >&2; exit 1; }
+  address=$(address_of "$name")
   out=docs/$address
   mkdir -p "$out/images"
   grep -o 'images/[a-z-]*\.jpg' "$game/$name.md" | while read -r image; do
@@ -54,3 +58,9 @@ page evil-queen "The Evil Queen" "For the Evil Queen’s player only"
 page queen-of-hearts "The Queen of Hearts" "For the Queen of Hearts’ player only"
 
 pdf "$qr" "$game/qr-codes.pdf"
+
+# The picture for the TV: nothing else on the page, and no QR code.
+backdrop=docs/$(address_of backdrop)
+mkdir -p "$backdrop"
+cp templates/backdrop.html "$backdrop/index.html"
+cp "$game/images/backdrop.jpg" "$backdrop/"

@@ -15,6 +15,8 @@ A Christmas heist for a DM and three 5th-level players, using the 2024 rules.
 
 [qr-codes.pdf](the-naughty-list-job/qr-codes.pdf) has one QR code per page: the adventure, then each queen. Give each player only her own.
 
+The [TV background](docs/ace21e92ebeba0afddc66e9d/index.html) is a page with only a picture on it, for the players to see between scenes. Click it to fill the screen.
+
 ## The website
 
 GitHub Pages serves the `docs/` folder. Each page has a random address, listed in [addresses.txt](the-naughty-list-job/addresses.txt), and no page links to another. **Keep this repo private.** The site itself is public, so the random addresses are all that stops players finding the spoilers.
