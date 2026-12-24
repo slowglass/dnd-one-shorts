@@ -6,6 +6,8 @@
 
 <div class="intro">
 
+**Queen Cordelia Rose Hart**
+
 **Level 5 Barbarian · Path of the Zealot**
 
 Orc · Soldier · Proficiency bonus +3

@@ -6,6 +6,8 @@
 
 <div class="intro">
 
+**Queen Isolde Winterbourne**
+
 **Level 5 Sorcerer · Draconic Sorcery**
 
 High Elf · Noble · Proficiency bonus +3
