@@ -45,7 +45,8 @@ thead th { color: var(--main); font-size: .9rem; vertical-align: bottom; }
 .hero { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 1.75rem; align-items: start; }
 .hero > p { margin: 0; }
 .hero img { display: block; width: 100%; height: auto; border: 3px solid var(--main); border-radius: 10px; }
-.intro > p:first-child { color: var(--main); font-size: 1.15rem; margin-bottom: 0; }
+.intro > p:first-child { margin-bottom: .4rem; color: var(--deep); font: 700 1.5rem/1.2 Caladea, Cambria, serif; }
+.intro > p:nth-child(2) { color: var(--main); font-size: 1.15rem; margin-bottom: 0; }
 .intro em { font: italic 1.1rem/1.45 Caladea, Cambria, serif; }
 
 .vitals table, .abilities table { table-layout: fixed; margin-bottom: .75rem; }
@@ -94,9 +95,9 @@ details p { margin: .5rem 0 0; }
 .adventure blockquote { margin: 0 0 1.2rem; padding: .9rem 1.2rem; border-radius: 8px; background: var(--tint); font: italic 1.1rem/1.5 Caladea, Cambria, serif; }
 .adventure blockquote p { margin: 0; }
 .adventure h3 { font-size: 1.35rem; }
-.adventure h3[id$=snow-queen] { color: #17517e; }
-.adventure h3[id$=evil-queen] { color: #1c5c3f; }
-.adventure h3[id$=queen-of-hearts] { color: #a3101d; }
+.adventure h3[id^=the-snow-queen] { color: #17517e; }
+.adventure h3[id^=the-evil-queen] { color: #1c5c3f; }
+.adventure h3[id^=the-queen-of-hearts] { color: #a3101d; }
 .adventure .task-list { padding: 0; list-style: none; }
 .adventure input[type=checkbox] { width: 1.15rem; height: 1.15rem; margin: 0 .5rem 0 0; vertical-align: -.15rem; accent-color: var(--main); }
 .adventure h2, .adventure h3 { clear: both; }
@@ -147,13 +148,55 @@ details p { margin: .5rem 0 0; }
   .site-bar, .contents, .to-contents, .reset { display: none; }
   h1 { font-size: 26pt; }
   h2 { font-size: 14pt; margin-top: 1.4rem; }
-  h2, h3, h3 + p:has(> em:only-child) { break-after: avoid; }
+  h2, h3, h3 + p:has(+ p > em:only-child), p:has(+ table) { break-after: avoid; }
   #enemies { break-before: page; }
-  table, blockquote, li, details { break-inside: avoid; }
+  table, tr, blockquote, li, details { break-inside: avoid; }
+  #moments-made-for-each-of-them + table { font-size: 9.5pt; line-height: 1.3; }
+  #moments-made-for-each-of-them + table :is(th, td) { padding-block: .7mm; }
   p { orphans: 3; widows: 3; }
   .picture { width: 135mm; margin: 0 auto 4mm; }
   .picture:has([align=right]) { width: 50mm; margin: 0 0 3mm 6mm; }
   .hero { grid-template-columns: 6cm minmax(0, 1fr); }
   .vitals td { font-size: 15pt; }
   .vitals th { font-size: 8pt; }
+
+  /* Character sheets fit on two pages, with the title beside the portrait. */
+  body:not(.adventure) { page: sheet; font-size: 9.4pt; line-height: 1.33; }
+  body:not(.adventure) main { position: relative; }
+  body:not(.adventure) h1 { position: absolute; top: 0; left: 6.6cm; font-size: 24pt; }
+  .hero { gap: 6mm; }
+  .intro { padding-top: 11mm; }
+  .intro > p:first-child { font-size: 13pt; margin-bottom: 1mm; }
+  .intro > p:nth-child(2) { font-size: 11pt; }
+  .intro em { font-size: 10pt; }
+  .intro p { margin-bottom: 2mm; }
+  .vitals table, .abilities table { margin-bottom: 2mm; }
+  .vitals td { font-size: 14pt; }
+  .abilities tbody tr:first-child td:not(:first-child) { font-size: 12pt; }
+  .abilities th, .abilities td { padding-block: .2mm; }
+  .attacks table { margin-bottom: 0; }
+  .attacks th { padding: 0 0 .5mm; font-size: 8pt; }
+  .attacks td { padding-block: .8mm; }
+  .columns { column-gap: 7mm; }
+  .columns h3 { font-size: 10.5pt; margin-bottom: .5mm; }
+  .columns p { margin-bottom: 2mm; }
+  .columns li { margin-bottom: .4mm; }
+  .columns ol, .columns ul { margin-bottom: 2mm; }
+  body:not(.adventure) h2 { margin: 3.5mm 0 2mm; font-size: 13pt; }
+  #spells { break-before: page; margin-top: 0; }
+  .tick { width: 3.4mm; height: 3.4mm; margin: 0 1mm .4mm 0; border-width: .3mm; border-radius: .8mm; }
+  .tracker { height: 11mm; align-items: flex-start; margin-bottom: 2mm; padding: 1mm 2mm; border-width: .3mm; font-size: 8pt; color: var(--main); }
+  .tracker input { display: none; }
+  body:not(.adventure) p { margin-bottom: 1.8mm; }
+  details { padding: 1.5mm 3mm; border-width: .4mm; }
+  summary { list-style: none; }
+  details p { margin: .5mm 0 0; }
+  .queen-of-hearts .columns { line-height: 1.27; }
+  .queen-of-hearts .columns p { margin-bottom: 1.5mm; }
+  .notes { margin-top: 3mm; break-inside: avoid; font-size: 8pt; color: var(--main); }
+  .notes textarea { height: 22mm; min-height: 0; margin-top: .5mm; border-width: .3mm; resize: none; }
+  .evil-queen .notes textarea { height: 80mm; }
+  .queen-of-hearts .notes textarea { height: 85mm; }
+  details::details-content { content-visibility: visible; height: auto; }
 }
+@page sheet { margin: 10mm 13mm; @bottom-center { content: none; } }

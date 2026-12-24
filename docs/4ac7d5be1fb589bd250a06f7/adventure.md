@@ -87,9 +87,67 @@ Run only the route they choose. Each has three obstacles. Let a different player
 | **The Stables:** in with the reindeer | Get past eight bored reindeer who bully newcomers | Rudolph recognises a fellow outcast, and wants to talk about it | Cross the yard under the searchlight |
 | **The Front Gate:** audition for the choir | Pass as wholesome carol singers | Perform. The players must actually sing one line, or bribe the judge | Leave the choir, which nobody has ever been allowed to do |
 
-**Something is off.** Wherever they go, the elves are smiling. They smile when they drop things on their feet. One is smiling with tears running down his cheeks.
+The leads, moments and rolls below are suggestions, at about 10 minutes for each obstacle. If somebody has a daft but plausible plan, let it work. For a first-time group, nudge them towards the Post Room, because it gets all three squabbling straight away.
 
-**Secret 1: the mouse.** On any route they meet a mouse in the remains of a coachman’s uniform. The Fairy Godmother turned him into a servant for one night, long ago. She never asked him, and she never once said thank you. He will swear to it. He is an old friend of Ash’s, and may let slip that he calls her Miss Ella.
+**Running late?** Cut obstacle 2. On the Stables route, cut the bullies instead and keep Rudolph.
+
+### The Post Room
+
+> A brass hatch marked PARCELS ONLY. Beside it, one box. It would be snug for two.
+
+1. **One parcel** (Queen of Hearts, Athletics +7). Ask each player what she refuses to leave behind, and who is on the bottom.
+    - **Fail:** the box splits, and a royal foot sticks out for the rest of the act.
+    - **Moment:** an elf says, “Back of the queue, please, parcel.” She has never queued.
+2. **Sorting machine** (Evil Queen, Sleight of Hand +5 or tinker’s tools). Go round the table: one is stamped, one squashed, one ribboned. She reaches out to jam the gears.
+    - **Fail:** they are gift-wrapped, and the next roll has disadvantage.
+3. **The clerk** (Snow Queen, Deception +7). The label says “One rocking horse, fragile.”
+    - **Clerk:** “Lovely! Could it rock for me?”
+    - **Moment:** he recognises her and fetches 300 years of her complaint letters, all marked Return to Sender.
+    - **Fail:** he believes them, and sends them off to be painted.
+
+**The mouse** is in the dead letter tray, with years of unanswered letters to the Fairy Godmother.
+
+### The Stables
+
+> Eight reindeer look up from a card game. The biggest one kicks the door shut behind you. “New, are you?”
+
+1. **The bullies** (Queen of Hearts, Intimidation +4 or Animal Handling +3). They want a forfeit: wear the antlers and prance.
+    - **Moment:** “There’s a queue for the trough, love.”
+    - **Fail:** all three wear antlers until Act 2.
+2. **Rudolph** (Snow Queen, Persuasion +7). He sits alone in the end stall.
+    - **Rudolph:** “They only like me when it’s foggy. Do you ever get that?” An honest answer about being left out succeeds with no roll.
+    - **Fail:** he gets weepy, his nose lights up, and the next roll has disadvantage.
+3. **The searchlight** (Evil Queen, Stealth +5). The others need a distraction or cover, because the Queen of Hearts clanks.
+    - **Moment:** as an old crone, she is offered a seat, soup and all of the sentry’s secrets.
+    - **Fail:** the light lands on them, and they must pose as a nativity scene until it moves on.
+
+**The mouse** is asleep in a nosebag, and still talks about horses as former colleagues.
+
+### The Front Gate
+
+> A banner reads CHOIR AUDITIONS, ALL WELCOME. Forty carol singers turn round together. They are all smiling.
+
+1. **Look wholesome** (Evil Queen, Deception +4, or cast Old Crone). The steward asks each of them for her favourite thing about Christmas.
+    - **Moment:** the sentry fusses over the poor old crone, and tells her nobody has blinked since four o’clock.
+    - **Fail:** they are handed matching bobble hats, which are compulsory.
+2. **Perform** (everyone). Each player sings one line, and any real singing passes. To bribe the judge instead, the Snow Queen uses Persuasion +7.
+    - **Judge:** “Hmm. Again, but as if you’ve ever felt joy.”
+    - **Fail:** they pass anyway, and are given a solo.
+3. **Leave the choir** (Queen of Hearts, Intimidation +4 or a royal decree). The song has no last verse, and the singers close in, still smiling.
+    - **Moment:** “There’s a queue to leave. It’s been here since 1843.”
+    - **Fail:** they get out, but the choir follows them, humming.
+
+**The mouse** is under the conductor’s stand, the only one not singing.
+
+### On every route
+
+**Something is off.** Wherever they go, the elves are smiling. Build it up. First it’s funny: they smile when they drop things on their feet. Then it’s odd. Just before the workshop, they pass one smiling with tears running down his cheeks.
+
+**Secret 1: the mouse.** On any route they meet a mouse in the remains of a coachman’s uniform. The Fairy Godmother turned him into a servant for one night, long ago. Make sure they hear him say, “One night I was a coachman. She never asked me, and she never said thank you.” He will swear to it, and they can use it at midnight. He is an old friend of Ash’s, and may let slip that he calls her Miss Ella.
+
+**Wicked tokens.** Give one whenever somebody blames another queen for a failure.
+
+**The end of the act.** The singing stops dead as they open the workshop door.
 
 ## Act 2: The workshop
 
@@ -106,6 +164,7 @@ Run only the route they choose. Each has three obstacles. Let a different player
 - The Godmother arrived with a fruit basket. By four o’clock Santa was in a snow globe.
 - She is rewriting the List in the vault. At the twelfth chime of midnight, everybody turns Good.
 - Mrs Claus knows precisely who these three are. She has read their files, and is quite a fan of the Queen of Hearts.
+- The vault can’t be forced. “Don’t bother with lockpicks. They only want an honest answer, and they’ve never had one from a hero.”
 
 Her cocoa **counts as a long rest and clears all exhaustion**. She offers a bargain: stop the Godmother, and she will sign **one pardon**. There are three of them. Leave the room to argue.
 
@@ -121,7 +180,11 @@ Her cocoa **counts as a long rest and clears all exhaustion**. She offers a barg
 
 *The big character moments are here, so give each player the floor.*
 
-The vault door has three locks, one for each queen, and each speaks in a kindly voice. It reads out a villainess’s worst deed, exactly as the storybooks tell it. The lock opens when she does one of these things in front of the others:
+The vault door has three locks, one for each queen, and each speaks in a kindly voice. It reads out a villainess’s worst deed, exactly as the storybooks tell it, and then asks:
+
+> “That is how the story goes. Is that how it was, dear?”
+
+Then wait. Most players will argue, and that opens it. The lock opens when she does one of these things in front of the others:
 
 - Tells **what the story left out.**
 - Admits **the one part she regrets.**
@@ -129,7 +192,46 @@ The vault door has three locks, one for each queen, and each speaks in a kindly 
 
 No roll is needed. If the players enjoy it, let the other two heckle.
 
-**Inside.** The List is a book the size of a door, open on a lectern, with the Red Pen beside it. The three names glow like embers. Then they read the rule on the first page:
+**If they get stuck,** the lock helps:
+
+- **She just denies it:** “That’s what the heroes said. What really happened?”
+- **They try to pick or smash it:** “Oh no, dear. I only open for the truth.”
+
+**Playing the locks.** Read each one slowly and sweetly, like a bedtime story. Keep to this order, because the Queen of Hearts gives you the loudest finish. The sample answers are for a player who freezes, so let her find her own first. If an answer is sincere, leave a beat of silence before the lock opens. If she goes for laughs, that opens it too.
+
+### The Snow Queen’s lock
+
+> “Once upon a time there was a boy called Kay, who had a warm home and a best friend. The Snow Queen stole him away on her sleigh, and kissed him until he forgot them both. She stole a child from his friends. That is how the story goes. Is that how it was, dear?”
+
+- **What it left out:** “He tied his sledge to mine. Nobody had come looking for him, so I gave him a palace and a puzzle.”
+- **A regret:** “I knew somebody was looking for him. I didn’t tell him.”
+- **She’d do it again:** “He was the only guest I ever had who could finish a jigsaw. I’d take him twice.”
+- **If she stalls:** the lock asks, “It’s a very big palace, dear. Who else was in it?”
+- **It opens:** “Thank you, dear. It must have been so quiet.” The frost on the lock melts.
+
+### The Evil Queen’s lock
+
+> “Once upon a time there was a girl as white as snow, who never hurt a soul. The Queen asked her mirror one question too many, and took the girl an apple. She poisoned a girl for being pretty. That is how the story goes. Is that how it was, dear?”
+
+- **What it left out:** “That mirror ranked me every morning for twenty years. Nobody ever asks who hung it there.”
+- **A regret:** “She said thank you for the apple. I do think about that.”
+- **She’d do it again:** “It was flawless work. My only mistake was not checking for princes.”
+- **If she stalls:** the lock asks, “And what did the mirror say the next morning, dear? Did it help?”
+- **It opens:** “There. And nobody had to be the fairest.” The lock clouds over like breath on glass.
+
+### The Queen of Hearts’ lock
+
+> “Once upon a time there was a queen who shouted. She shouted at the gardeners, the cook and the flamingos, and everyone lost their heads. She was so angry that nobody ever told her the truth. That is how the story goes. Is that how it was, dear?”
+
+- **What it left out:** “My husband pardons them all afterwards. I KNOW he does. I’ve never stopped him.”
+- **A regret:** “They let me win at croquet. Every time. I’d have liked one proper game.”
+- **She’d do it again:** “They painted my roses! OFF WITH THEIR HEADS! And yours!”
+- **If she stalls:** the lock asks, “Has anyone ever beaten you at croquet, dear? Would they have said?”
+- **It opens:** “Well, now somebody has told you.” The lock’s head falls off.
+
+### Inside the vault
+
+The List is a book the size of a door, open on a lectern, with the Red Pen beside it. The three names glow like embers. Then they read the rule on the first page:
 
 > *No name may be struck out. A name may only be exchanged for another.*
 
@@ -198,6 +300,7 @@ All three are 5th-level characters built with the 2024 rules and the standard ar
 
 |  | Snow Queen | Evil Queen | Queen of Hearts |
 | --- | --- | --- | --- |
+| **Name** | Queen Isolde Winterbourne | Queen Morwenna Vane | Queen Cordelia Rose Hart |
 | **Class** | Sorcerer 5 | Artificer 5 | Barbarian 5 |
 | **Subclass** | Draconic Sorcery | Alchemist | Path of the Zealot |
 | **Species** | High Elf | Human | Orc |
@@ -210,7 +313,17 @@ All three are 5th-level characters built with the 2024 rules and the standard ar
 
 Species is only there for the numbers. Each queen looks however her player likes. Their proficiency bonus is +3.
 
+**Their names.** If a player wants a choice, each queen has two spares:
+
+- **Snow Queen:** Sigrid Hoarfrost or Eirwen Frost
+- **Evil Queen:** Belladonna Thorne or Grimhilde
+- **Queen of Hearts:** Scarlett Hart or Regina Bloodworth
+
+**A running joke.** Each queen can get the others’ names slightly wrong all night: “Isolde Winterbottom”, “Morwenna Vain” and “Cordelia Tart”. Give a Wicked token for a particularly good one.
+
 ### The Snow Queen
+
+**Queen Isolde Winterbourne**
 
 *Elegant, glacial and never wrong. She has lived next door to Santa for three hundred years, and the fence is on her side.*
 
@@ -256,6 +369,8 @@ Species is only there for the numbers. Each queen looks however her player likes
 - **Secret aim:** get Santa to sign over the disputed twelve feet of garden.
 
 ### The Evil Queen
+
+**Queen Morwenna Vane**
 
 *The cleverest person in any room, and she has a mirror to confirm it. She already has a plan. The plan has a plan.*
 
@@ -311,6 +426,8 @@ Species is only there for the numbers. Each queen looks however her player likes
 - **Secret aim:** come out of tonight with the Red Pen. Imagine the uses.
 
 ### The Queen of Hearts
+
+**Queen Cordelia Rose Hart**
 
 *Loud, royal and armed. She has never been subtle or lost a game of croquet, because nobody has dared to win.*
 

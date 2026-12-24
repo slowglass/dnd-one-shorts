@@ -6,6 +6,8 @@
 
 <div class="intro">
 
+**Queen Morwenna Vane**
+
 **Level 5 Artificer · Alchemist**
 
 Human · Noble · Proficiency bonus +3

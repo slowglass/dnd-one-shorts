@@ -32,4 +32,4 @@ GitHub Pages serves the `docs/` folder. Each page has a random address, listed i
 
 ## Making changes
 
-Edit the Markdown files in `the-naughty-list-job/`, then run `./build.sh` to rebuild the web pages, the adventure's PDF and the QR codes. The three character PDFs were made separately, so the script only copies them to the site. To change a page's address, edit `addresses.txt`, delete the old folder in `docs/` and run the script again. Any QR codes you've already printed for that page will stop working.
+Edit the Markdown files in `the-naughty-list-job/`, then run `./build.sh` to rebuild the web pages, the PDFs and the QR codes. To change a page's address, edit `addresses.txt`, delete the old folder in `docs/` and run the script again. Any QR codes you've already printed for that page will stop working.
